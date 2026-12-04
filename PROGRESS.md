@@ -449,3 +449,4 @@
 - La ficha carga la edición y sus cuatro historiales en un lote Neon HTTP. Las cinco consultas conservan filtros y orden, con una sola petición de red por ficha. Se conserva el 404 de ediciones inexistentes y el aviso cuando falla la lectura.
 - El cambio usa la conexión y las dependencias existentes.
 - Una prueba con el transporte Neon HTTP simulado comprobó una sola solicitud con cinco sentencias y la respuesta 404 para una edición inexistente.
+- Pasaron las 90 pruebas unitarias, TypeScript, el build de producción y las 28 pruebas Playwright en escritorio y móvil. Se ajustó el selector del enlace general de Fondo Emprender para distinguirlo de los enlaces a sus convocatorias.
